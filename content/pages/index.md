@@ -223,7 +223,7 @@ This course builds on foundational programming and machine learning concepts to 
 
 ### Contact
 
-For questions about the modules, or if you are an instructor looking for module solutions and teaching materials, please contact Naomi Levy-Strumpf at [naomi.levy.strumpft@utoronto.ca](mailto:naomi.levy.strumpft@utoronto.ca).
+For questions about the modules, or if you are an instructor looking for module solutions and teaching materials, please contact Naomi Levy-Strumpf at [naomi.levy.strumpf@utoronto.ca](mailto:naomi.levy.strumpf@utoronto.ca).
 
 ## License
 
